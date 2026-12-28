@@ -1,0 +1,17 @@
+titulo: Servicios para la comunidad
+texto: Los servicios de cada jornada dependen del equipo y de los odontólogos disponibles ese día.
+lista:
+  - nombre: Limpieza y prevención
+    detalle: Limpiezas dentales, flúor, revisiones y charlas de salud bucal.
+  - nombre: Tratamientos generales
+    detalle: Empastes y extracciones, incluidas las muelas del juicio.
+  - nombre: Odontopediatría
+    detalle: Atención dental para los niños.
+  - nombre: Prótesis dentales
+    detalle: Para volver a comer, hablar y sonreír con confianza.
+  - nombre: Endodoncia y cirugía dental
+    detalle: Tratamiento de conducto y procedimientos quirúrgicos.
+  - nombre: Periodoncia y ortodoncia
+    detalle: Cuidado de las encías y corrección de la posición de los dientes.
+  - nombre: Pacientes con necesidades especiales
+    detalle: Soluciones personalizadas para cada paciente.

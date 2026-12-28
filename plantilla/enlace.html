@@ -1,0 +1,5 @@
+{%- assign num = site.data.contacto.whatsapp | default: "" | remove: "-" | remove: " " | remove: "(" | remove: ")" | remove: "+" -%}
+{%- if num.size == 10 -%}{%- assign num = "1" | append: num -%}{%- endif -%}
+{%- if num != "" -%}https://wa.me/{{ num }}?text={{ include.mensaje | url_encode | replace: "+", "%20" }}
+{%- elsif site.data.contacto.correo and site.data.contacto.correo != "" -%}mailto:{{ site.data.contacto.correo }}?subject={{ include.mensaje | url_encode | replace: "+", "%20" }}
+{%- else -%}#contacto{%- endif -%}

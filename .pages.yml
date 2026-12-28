@@ -1,0 +1,181 @@
+media:
+  - name: fotos
+    label: Fotos
+    input: assets/fotos
+    output: /assets/fotos
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+content:
+  - name: operativos
+    label: Operativos realizados
+    type: collection
+    path: contenido/operativos
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view: { fields: [titulo, fecha, cifra], primary: titulo, default: { sort: fecha, order: desc } }
+    fields:
+      - { name: titulo, label: Lugar, type: string, required: true, description: 'Ejemplo: Los Alcarrizos, Santo Domingo' }
+      - { name: fecha, label: Fecha, type: date, required: true }
+      - { name: cifra, label: Resultado, type: string, description: 'Ejemplo: 67 personas atendidas' }
+      - { name: foto, label: Foto, type: image }
+      - { name: body, label: Qué se hizo, type: rich-text }
+  - name: proximo
+    label: Próximo operativo (aviso)
+    type: file
+    path: contenido/proximo.yml
+    fields:
+      - { name: mostrar, label: Mostrar el aviso en la web, type: boolean }
+      - { name: titulo, label: Título, type: string }
+      - { name: fecha, label: Fecha, type: string, description: 'Ejemplo: Sábado 16 de enero' }
+      - { name: hora, label: Hora, type: string }
+      - { name: lugar, label: Lugar, type: string }
+      - { name: detalle, label: Detalle, type: text }
+  - name: galeria
+    label: Galería de fotos
+    type: file
+    path: contenido/galeria.yml
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - name: fotos
+        label: Fotos
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{descripcion}' } }
+        fields:
+          - { name: foto, label: Foto, type: image, required: true }
+          - { name: descripcion, label: Qué se ve en la foto, type: string, required: true }
+  - name: contacto
+    label: Contacto y redes
+    type: file
+    path: contenido/contacto.yml
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - { name: texto, label: Texto, type: string }
+      - { name: whatsapp, label: WhatsApp, type: string, description: 'Solo números, ejemplo 8095551234. Activa todos los botones de la web.' }
+      - { name: telefono, label: Teléfono, type: string }
+      - { name: correo, label: Correo, type: string }
+      - { name: direccion, label: Dirección, type: string }
+      - { name: instagram, label: Enlace de Instagram, type: string }
+      - { name: facebook, label: Enlace de Facebook, type: string }
+      - { name: rnc, label: RNC, type: string }
+  - name: ayudar
+    label: Donaciones y cómo ayudar
+    type: file
+    path: contenido/ayudar.yml
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - name: opciones
+        label: Formas de ayudar
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{nombre}' } }
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: detalle, label: Detalle, type: text }
+          - { name: boton, label: Texto del botón, type: string }
+          - { name: mensaje, label: Mensaje que llega por WhatsApp, type: string }
+      - { name: donar_titulo, label: Título de donaciones, type: string }
+      - { name: donar_texto, label: Texto de donaciones, type: text }
+      - { name: donar_boton, label: Botón de donar, type: string }
+      - { name: donar_mensaje, label: Mensaje que llega por WhatsApp al donar, type: string }
+      - name: cuentas
+        label: Cuentas de banco (opcional, se ven en la web)
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{banco}' } }
+        fields:
+          - { name: banco, label: Banco, type: string }
+          - { name: tipo, label: Tipo de cuenta, type: string }
+          - { name: numero, label: Número, type: string }
+          - { name: titular, label: Titular, type: string }
+  - name: inicio
+    label: Portada
+    type: file
+    path: contenido/inicio.yml
+    fields:
+      - { name: titulo, label: Frase principal, type: string }
+      - { name: texto, label: Texto, type: text }
+      - { name: foto, label: Foto de portada, type: image }
+      - { name: foto_descripcion, label: Qué se ve en la foto, type: string }
+      - { name: boton_principal, label: Botón 1, type: string }
+      - { name: boton_secundario, label: Botón 2, type: string }
+      - { name: titulo_provincias, label: Título de las provincias, type: string }
+      - { name: provincias, label: Provincias (de 5 a 9), type: string, list: true }
+  - name: nosotros
+    label: Quiénes somos
+    type: file
+    path: contenido/nosotros.yml
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - { name: texto, label: Historia, type: text }
+      - { name: foto, label: Foto del equipo, type: image }
+      - { name: foto_descripcion, label: Qué se ve en la foto, type: string }
+      - { name: cita, label: Frase del doctor, type: text }
+      - { name: cita_autor, label: Autor de la frase, type: string }
+      - { name: mision, label: Misión, type: text }
+      - { name: vision, label: Visión, type: text }
+      - name: valores_lista
+        label: Valores
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{nombre}' } }
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: detalle, label: Detalle, type: text }
+  - name: servicios
+    label: Servicios
+    type: file
+    path: contenido/servicios.yml
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - { name: texto, label: Texto, type: string }
+      - name: lista
+        label: Servicios
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{nombre}' } }
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: detalle, label: Detalle, type: text }
+  - name: meta
+    label: Meta (unidad móvil)
+    type: file
+    path: contenido/meta.yml
+    fields:
+      - { name: mostrar, label: Mostrar en la web, type: boolean }
+      - { name: titulo, label: Título, type: string }
+      - { name: texto, label: Texto, type: text }
+      - { name: boton, label: Botón, type: string }
+  - name: preguntas
+    label: Preguntas frecuentes
+    type: file
+    path: contenido/preguntas.yml
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - name: lista
+        label: Preguntas
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{pregunta}' } }
+        fields:
+          - { name: pregunta, label: Pregunta, type: string }
+          - { name: respuesta, label: Respuesta, type: text }
+  - name: prensa
+    label: Prensa
+    type: file
+    path: contenido/prensa.yml
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - name: lista
+        label: Noticias
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{titular}' } }
+        fields:
+          - { name: medio, label: Medio, type: string }
+          - { name: titular, label: Titular, type: string }
+          - { name: fecha, label: Fecha, type: string }
+          - { name: enlace, label: Enlace, type: string }
+  - name: general
+    label: Logo, colores y nombre
+    type: file
+    path: contenido/general.yml
+    fields:
+      - { name: nombre, label: Siglas, type: string }
+      - { name: nombre_completo, label: Nombre completo, type: string }
+      - { name: logo, label: Logo, type: image }
+      - { name: color_principal, label: Color principal (oscuro), type: color }
+      - { name: color_acento, label: Color de botones (claro), type: color }
+      - { name: descripcion, label: Descripción para Google y WhatsApp, type: text }

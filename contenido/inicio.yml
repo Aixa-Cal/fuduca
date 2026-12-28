@@ -1,0 +1,15 @@
+titulo: Llevamos el dentista a donde hace falta
+texto: Somos la Fundación Doctor Uvencio Castillo. Montamos operativos odontológicos en comunidades de la República Dominicana, para niños y adultos de familias de escasos recursos.
+foto: /assets/fotos/equipo-fuduca.jpg
+foto_descripcion: Equipo de la Fundación Doctor Uvencio Castillo
+boton_principal: Quiero ayudar
+boton_secundario: Pedir un operativo
+titulo_provincias: Provincias donde hemos atendido
+provincias:
+  - San Juan
+  - La Vega
+  - Puerto Plata
+  - Sánchez Ramírez
+  - Santo Domingo
+  - San Pedro de Macorís
+  - La Altagracia

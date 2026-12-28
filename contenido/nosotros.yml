@@ -1,0 +1,22 @@
+titulo: Un dentista de Pedro Corto que volvió con su equipo
+texto: |
+  El doctor Uvencio Castillo nació en Pedro Corto, un distrito municipal de San Juan de la Maguana. Allí regresó con otros médicos de la comunidad para atender a sus vecinos, con una meta clara: cero caries.
+
+  La fundación lleva odontólogos, equipos y materiales a comunidades de distintas provincias. Montamos el consultorio en un local de la propia comunidad, como una iglesia.
+foto: /assets/fotos/equipo-odontologos.jpg
+foto_descripcion: Odontólogos de la fundación con batas y mascarillas en un operativo
+cita: Lo que queremos es seguir aportando un granito de arena a esas familias.
+cita_autor: Dr. Uvencio Castillo, presidente
+mision: Proporcionar servicios odontológicos de alta calidad y accesibles a todas las personas, especialmente a aquellas con necesidades desatendidas, con el objetivo de mejorar su salud y bienestar general.
+vision: Ser una organización líder en la atención dental y un modelo a seguir en la industria, contribuyendo a la erradicación de la mala salud bucal a nivel global.
+valores_lista:
+  - nombre: Compasión
+    detalle: Tratamos a todos los pacientes con empatía y comprensión.
+  - nombre: Excelencia
+    detalle: Nos esforzamos por ofrecer siempre los más altos estándares de atención dental.
+  - nombre: Integridad
+    detalle: Nos conducemos con honestidad y transparencia en todas nuestras acciones.
+  - nombre: Colaboración
+    detalle: Trabajamos juntos como equipo para mejorar la vida de las personas.
+  - nombre: Responsabilidad social
+    detalle: Hacemos una contribución positiva a la sociedad con nuestra labor odontológica.

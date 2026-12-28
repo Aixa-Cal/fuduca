@@ -1,0 +1,19 @@
+titulo: Otras formas de ayudar
+opciones:
+  - nombre: Regala tu tiempo
+    detalle: Buscamos odontólogos, estudiantes, enfermeras y personas que ayuden con la organización.
+    boton: Ser voluntario
+    mensaje: Hola, quiero ser voluntario de FUDUCA.
+  - nombre: Apoya desde tu empresa
+    detalle: Recibimos materiales, equipos, transporte y patrocinios de empresas e instituciones.
+    boton: Hablar de una alianza
+    mensaje: Hola, mi empresa quiere apoyar a FUDUCA.
+  - nombre: Pide un operativo
+    detalle: Si tu iglesia, escuela o junta de vecinos necesita atención dental, cuéntanos dónde queda.
+    boton: Pedir un operativo
+    mensaje: Hola, quiero pedir un operativo odontológico para mi comunidad.
+donar_titulo: Haz tu donación
+donar_texto: Puedes donar por transferencia bancaria. Escríbenos por WhatsApp y te enviamos los datos de la cuenta de la fundación.
+donar_boton: Donar por WhatsApp
+donar_mensaje: Hola, quiero hacer una donación a FUDUCA por transferencia bancaria.
+cuentas: []
